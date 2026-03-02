@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wi‑Fi connection issues – NAMI OC IT Helpdesk</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f7fafc;
+      color: #1a202c;
+    }
+    header {
+      background-color: #2c5282;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    nav a {
+      color: #2c5282;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    ol {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #4a5568;
+    }
+    code {
+      background-color: #edf2f7;
+      padding: 2px 4px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Wi‑Fi connection issues</h1>
+  </header>
+  <main>
+    <nav><a href="index.html">&larr; Back to help topics</a></nav>
+    <p>Here are step‑by‑step troubleshooting tips if your device won’t connect to Wi‑Fi or the connection is unstable.</p>
+    <ol>
+      <li>
+        <strong>Check your network status.</strong> Select the Network, Sound or Battery icon on the right side of the taskbar and make sure Wi‑Fi is turned on. If you’re not connected, choose your network from the list and select <strong>Connect</strong>.
+      </li>
+      <li>
+        <strong>Check Airplane mode.</strong> Go to <em>Settings &gt; Network & internet &gt; Airplane mode</em> and verify that Airplane mode is turned off.
+      </li>
+      <li>
+        <strong>Forget and reconnect to the network.</strong> In <em>Settings &gt; Network & internet &gt; Wi‑Fi</em>, choose <strong>Manage known networks</strong>. Select your network and click <strong>Forget</strong>. Then reconnect by selecting the network from the list and entering the password.
+      </li>
+      <li>
+        <strong>Restart your modem and router.</strong> Unplug the power cables from your router and modem (and remove any battery), wait 30 seconds, reconnect the modem, wait for lights to stabilize, then reconnect the router. After both devices restart, reconnect your PC to Wi‑Fi.
+      </li>
+      <li>
+        <strong>Try the other frequency band.</strong> Many routers broadcast two networks: 2.4 GHz and 5 GHz. If you see both networks listed, try connecting to the other one. Sometimes switching bands improves stability.
+      </li>
+      <li>
+        <strong>Test on another device.</strong> If another laptop or phone can connect to the same network, the issue might be specific to your device.
+      </li>
+      <li>
+        <strong>Reset the network stack (advanced).</strong> Open the Start menu and search for <em>Command Prompt</em>. Right‑click it and choose <em>Run as administrator</em>. In the command prompt, run the following commands one at a time, pressing Enter after each:
+        <pre>
+netsh winsock reset
+netsh int ip reset
+ipconfig /release
+ipconfig /renew
+ipconfig /flushdns
+        </pre>
+        Restart your computer and try connecting again.
+      </li>
+      <li>
+        <strong>Reinstall the network adapter driver (advanced).</strong> If problems persist after resetting the network stack, open <em>Device Manager</em>, expand <em>Network adapters</em>, right‑click your wireless adapter and select <strong>Uninstall device</strong>. Choose to remove the driver if prompted, then restart your PC. Windows will install the latest driver automatically. If it doesn’t, download the driver from your PC manufacturer’s website using another device and install it manually.
+      </li>
+      <li>
+        If none of these steps work, run a ping test to your router (for example, <code>ping&nbsp;192.168.1.1</code>) to check connectivity. Persistent timeouts indicate a router or ISP issue. Contact your internet provider or IT support for further assistance.
+      </li>
+    </ol>
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows">Microsoft – Fix Wi‑Fi connection issues in Windows</a></li>
+    </ul>
+  </main>
+  <footer>
+    <p>&copy; 2026 NAMI OC IT Helpdesk</p>
+  </footer>
+</body>
+</html>

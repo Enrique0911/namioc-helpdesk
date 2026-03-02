@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OneDrive sync problems – NAMI OC IT Helpdesk</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f7fafc;
+      color: #1a202c;
+    }
+    header {
+      background-color: #2c5282;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    nav a {
+      color: #2c5282;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    ol {
+      padding-left: 1.2rem;
+    }
+    li {
+      margin-bottom: 0.75rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #4a5568;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fix OneDrive sync problems</h1>
+  </header>
+  <main>
+    <nav><a href="index.html">&larr; Back to help topics</a></nav>
+    <p>If your OneDrive personal, work or school files aren’t syncing correctly, try these fixes in order. They won’t delete your files.</p>
+    <ol>
+      <li>
+        <strong>Check your connection and account.</strong> Make sure you’re online and signed in to the correct account. The OneDrive cloud icon should appear in your taskbar or menu bar. If you exceed your storage limit, free up space or purchase additional storage.
+      </li>
+      <li>
+        <strong>Unlink and re‑link OneDrive.</strong> On Windows, select the OneDrive cloud icon > <em>Help & Settings</em> > <em>Settings</em>, then go to the <em>Account</em> tab and choose <strong>Unlink this PC</strong>. Confirm, then sign in again when prompted and choose the existing OneDrive folder to re‑link and start syncing again. On a Mac, open the OneDrive app > <em>Preferences</em> > <em>Account</em> and select <strong>Unlink this Mac</strong>, then sign back in.
+      </li>
+      <li>
+        <strong>Reset the OneDrive sync app (Windows).</strong> Press <em>Windows key + R</em> to open the Run dialog. Type <code>wsreset.exe</code> and select <strong>OK</strong>. If syncing still doesn’t work, press <em>Windows + R</em> again and run <code>%localappdata%\Microsoft\OneDrive\onedrive.exe /reset</code>. If you get a “Windows cannot find” message, try <code>C:\Program Files\Microsoft OneDrive\onedrive.exe /reset</code> or <code>C:\Program Files (x86)\Microsoft OneDrive\onedrive.exe /reset</code>. After the command runs, start OneDrive from the Start menu to complete the reset.
+      </li>
+      <li>
+        <strong>Reset OneDrive on macOS.</strong> In the Mac menu bar, select the OneDrive icon &gt; <em>Preferences</em> &gt; <em>Quit OneDrive</em>. In Finder, open <code>Applications</code>, right‑click OneDrive and choose <em>Show Package Contents</em>, then open <code>Contents &gt; Resources</code> and double‑click <code>ResetOneDriveApp.command</code> (or <code>ResetOneDriveAppStandalone.command</code> if using the standalone app). Start OneDrive and sign in when prompted.
+      </li>
+      <li>
+        <strong>Reset or reinstall the mobile app.</strong> On Android, go to <em>Settings &gt; Apps &gt; OneDrive</em>, tap <em>Force Stop</em>, then <em>Clear data</em> and <em>Clear cache</em>. Uninstall and reinstall the app from Google Play. On iOS, go to <em>Profile &gt; Settings &gt; Account</em>, select the account and tap <strong>Reset</strong>, or uninstall and reinstall the app.
+      </li>
+      <li>
+        If syncing still doesn’t work, check for Windows or macOS updates, ensure you have the latest version of OneDrive, or contact IT for further help.
+      </li>
+    </ol>
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://support.microsoft.com/en-us/office/unlink-and-re-link-onedrive">Microsoft – Unlink and re‑link OneDrive</a></li>
+      <li><a href="https://support.microsoft.com/en-us/office/reset-onedrive">Microsoft – Reset OneDrive</a></li>
+    </ul>
+  </main>
+  <footer>
+    <p>&copy; 2026 NAMI OC IT Helpdesk</p>
+  </footer>
+</body>
+</html>
